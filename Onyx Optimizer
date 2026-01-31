@@ -1,0 +1,87 @@
+<header>
+  <div class="hero">
+    <h1>Ylli Optimizer</h1>
+    <p>Professional Fortnite Optimization for Maximum FPS & Smooth Gameplay</p>
+    <div class="hero-buttons">
+      <a href="#services"><button>See My Services</button></a>
+      <a href="#contact"><button>Contact Me</button></a>
+    </div>
+  </div>
+</header>
+
+<nav>
+  <a href="#about">About Me</a>
+  <a href="#services">Services</a>
+  <a href="#projects">Case Studies</a>
+  <a href="#tips">Tips & Tricks</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about" class="card">
+  <h2>About Me</h2>
+  <p>I specialize in optimizing Windows PCs specifically for Fortnite.  
+     My mission is to help players achieve higher FPS, lower latency, and smoother gameplay, even on low-end systems.</p>
+  <p>Through safe tweaks, registry optimizations, service management, and graphics adjustments, I help Fortnite players get the most out of their PCs.</p>
+</section>
+
+<section id="services" class="card">
+  <h2>My Fortnite Optimization Services</h2>
+  <div class="service">
+    <h3>FPS Boost for Fortnite</h3>
+    <p>Improve frame rates by adjusting graphics settings, disabling unnecessary Windows services, and optimizing GPU usage for smoother gameplay.</p>
+    <a href="https://www.mediafire.com/file/6el2gogzn7cg15t/Platinum+Optimizer.7.4.By.@STEFANO83223.@Aledect.bat/file" target="_blank">
+      <button>Download Platinum Optimizer</button>
+    </a>
+  </div>
+  <div class="service">
+    <h3>Latency Reduction</h3>
+    <p>Reduce input lag and ping by optimizing network settings and minimizing background processes during Fortnite matches.</p>
+  </div>
+  <div class="service">
+    <h3>Low-End PC Tweaks</h3>
+    <p>Enable Fortnite to run smoothly on older or low-spec PCs by applying advanced tweaks without risking system stability.</p>
+  </div>
+  <div class="service">
+    <h3>Registry & Startup Optimization</h3>
+    <p>Clean Windows registry, manage startup programs, and tweak system settings to maximize Fortnite performance.</p>
+  </div>
+</section>
+
+<section id="projects" class="card">
+  <h2>Fortnite Case Studies</h2>
+  <div class="project">
+    <h3>Old Laptop Fortnite Boost</h3>
+    <p>Took a 2015 laptop from 30 FPS to 90 FPS stable on Fortnite with safe tweaks and graphics optimizations.</p>
+  </div>
+  <div class="project">
+    <h3>Online Competitive Setup</h3>
+    <p>Optimized a mid-range PC for competitive Fortnite gaming, reducing latency by 40ms and improving FPS consistency.</p>
+  </div>
+</section>
+
+<section id="tips" class="card">
+  <h2>Fortnite Optimization Tips</h2>
+  <ul>
+    <li>Keep GPU drivers up-to-date for the latest Fortnite patches.</li>
+    <li>Set Fortnite graphics to "Performance Mode" for max FPS on low-end PCs.</li>
+    <li>Disable background programs and overlays that may cause lag.</li>
+    <li>Use wired internet when possible to reduce ping.</li>
+    <li>Regularly clean temporary files and optimize storage.</li>
+  </ul>
+</section>
+
+<section id="contact" class="card">
+  <h2>Contact Me</h2>
+  <p>If you want to optimize your PC for Fortnite or use Platinum Optimizer, get in touch!</p>
+  <button onclick="alert('Add your email, Discord, or Instagram here!')">Contact Me</button>
+</section>
+
+<footer>
+  <p>© 2026 Ylli Optimizer | Fortnite Performance Specialist 🚀</p>
+  <p>
+    Follow me: 
+    <a href="#">Twitter</a> | 
+    <a href="#">Instagram</a> | 
+    <a href="#">Discord</a>
+  </p>
+</footer>
